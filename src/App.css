@@ -1,0 +1,97 @@
+body{
+    background-color: #1d1d1d;
+}
+
+.container-pagina{
+  font-family: sans-serif;
+  padding: 0px; /*deixa um espaço de 40px nas bordas */
+  background-color: #f8fafc; /* Aplica uma cor de fundo cinza */
+  min-height: 100vh; /* Forçar o fundo a cobrir toda a altura da tela */
+}
+
+.cabecalho{
+  text-align: center; /* Centralizar os textos */
+  margin-bottom: 40px; /* Cria espaço de 40px abaixo do cabeçalho*/
+  background-color: #aab4c2;
+  padding: 10px;
+}
+
+/* Define a cor do titulo principal */
+.cabecalho h1{
+  color: #0f172a; /* Usa tom de azul escuro quase preto */
+}
+
+/* Define a cor do texto de apoio */
+.cabecalho p{
+  color: #2c3541;
+  font-weight: bold;
+}
+
+/* Cria a area de exibição onde os cards ficarão lado a lado */
+.grid-cards{
+  display: flex; /* Ativa o sistema flexbox para alinhar os items */
+  flex-wrap: wrap; /* se faltar espaço na linha, ele joga  o conteudo para baixo */
+  gap: 20px; /* Deixa uma separação de 20px entra cada card */
+  justify-content: center; /* Centraliza o grupo de cards na tela */
+}
+
+/* Define a estrutura visual de cada card individual */
+.card-item{
+  background-color: #ffffff; /* Define a cor de fundo do card */
+  border-radius: 8px;
+  padding: 0 0 20px 0; /* remove o espaço do topo/lados */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Cria uma sombra suave nas bordas */
+  width: 280px; /* fixa a largura de todos os cards em 280px */
+  display: flex; /* Ativa a flex-box interno de cards */
+  flex-direction: column; /* Alinha os elementos de cima para baixo */
+  gap: 12px; /* cria uma espaço de 12px entre os cards */
+  border: 1px solid; /* cria uma borda fina */
+  overflow: hidden; /* Corta qualquer conteudo que passe das bordas */
+}
+
+/* Define o comportamento da imagem do card */
+.card-imagem{
+  width: 100%; /* Força a imagem ocupar 100% DA largura do card */
+  height: 260px; /* Fixa a altura da imagem em 160px */
+  object-fit: cover;
+}
+
+
+
+.card-conteudo{
+  padding: 0 20px; /* da um espaço de 20px nas laterais */
+  display: flex; /* Ativa a flex-box para os textos */
+  flex-direction: column; /* organiza os textos um embaixo do outro */
+  gap: 10px; /* Deixa 10px de espaço entre os textos */
+}
+
+.categoria-badge{
+  align-self: flex-start; /* Faz a etiqueta ter apenas o tamanho do seu propio texto*/
+  background-color: #e0f2f3; /* Azul claro */
+  color: #0369a1; /* Azul escuro  */
+  padding: 4px 8px; /* Da um espaçamento interno na etiqueta */
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* titulo que vai dentro do card */
+.card-item h3{
+  margin: 0;
+  color: #1e293b; /* Azul escuro acizentado */
+  font-size: 1.25rem;
+}
+
+footer{
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+  margin-top: 20px;
+  border: 1px solid;
+  border-radius: 5px;
+  background-color: black;
+}
+
+footer p{
+  width: 50%;
+}
